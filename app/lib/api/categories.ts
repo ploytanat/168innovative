@@ -90,39 +90,55 @@ export function getAllCategorySlugs(): Promise<string[]> {
 
 /* ================= Single Category ================= */
 
+/**
+ * Throws when WordPress cannot answer (outage, rate limit, bad JSON) so unstable_cache does
+ * not store it: caching that as "no such category" showed "ไม่พบหมวดสินค้า" for 6 hours.
+ * A real empty answer (unknown slug) still resolves to null and is cached.
+ */
 function getCategoryRawBySlug(slug: string): Promise<WPProductCategory | null> {
   return unstable_cache(
     async () => {
-      const data = await fetchJSON<WPProductCategory[]>(
-        `${BASE}/wp-json/wp/v2/product_category?slug=${slug}&per_page=1&_fields=${CATEGORY_FIELDS}`,
-        [],
-        `category ${slug}`
-      );
-      return data[0] ?? null;
+      const url = `${BASE}/wp-json/wp/v2/product_category?slug=${slug}&per_page=1&_fields=${CATEGORY_FIELDS}`
+      const res = await fetchWordPress(url, { next: { revalidate: 21600, tags: ["categories"] } })
+      if (!res?.ok) throw new Error(`category ${slug} unavailable: ${res?.status ?? "no response"}`)
+      const data = await readJson<WPProductCategory[] | null>(res, null)
+      if (!Array.isArray(data)) throw new Error(`category ${slug}: unreadable response`)
+      return data[0] ?? null
     },
-    [`category-raw-${slug}-v1`],
+    [`category-raw-${slug}-v2`],
     { revalidate: 21600, tags: ["categories"] }
   )();
 }
 
 export async function getCategoryIdBySlug(slug: string): Promise<number | null> {
-  const category = await getCategoryRawBySlug(slug);
-  return category?.id ?? null;
+  try {
+    const category = await getCategoryRawBySlug(slug);
+    return category?.id ?? null;
+  } catch (error) {
+    console.warn(error)
+    return null
+  }
 }
 
-export function getCategoryBySlug(
+export async function getCategoryBySlug(
   slug: string,
   locale: Locale
 ): Promise<CategoryView | null> {
-  return unstable_cache(
-    async () => {
-      const category = await getCategoryRawBySlug(slug);
-      if (!category) return null;
-      return mapCategory(category, locale);
-    },
-    [`category-${slug}-${locale}-v2`],
-    { revalidate: 21600, tags: ["categories"] }
-  )();
+  try {
+    return await unstable_cache(
+      async () => {
+        const category = await getCategoryRawBySlug(slug);
+        if (!category) return null;
+        return mapCategory(category, locale);
+      },
+      [`category-${slug}-${locale}-v3`],
+      { revalidate: 21600, tags: ["categories"] }
+    )();
+  } catch (error) {
+    // WordPress unavailable: not found for this request only; the next request tries again.
+    console.warn(error)
+    return null
+  }
 }
 
 /* ================= Mapper ================= */
