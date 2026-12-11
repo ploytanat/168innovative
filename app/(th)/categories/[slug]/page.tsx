@@ -93,8 +93,8 @@ export default async function CategoryPage({ params, searchParams }: Props) {
   ])
 
   if (!category) notFound()
-  const pageSize = 15
-  const catalogProducts = allProducts.map(product => ({ id: product.id, slug: product.slug, name: product.name, image: product.image, categoryId: product.categoryId, categorySlug: product.categorySlug, specs: product.specs, description: "", faqItems: [] }))
+  const pageSize = 16 // four full rows of four
+  const catalogProducts = allProducts.map(product => ({ id: product.id, slug: product.slug, name: product.name, image: product.image, categoryId: product.categoryId, categorySlug: product.categorySlug, specs: product.specs, card: product.card, description: "", faqItems: [] }))
   const result = {
     products: catalogProducts.slice((currentPage - 1) * pageSize, currentPage * pageSize),
     totalPages: Math.max(1, Math.ceil(allProducts.length / pageSize)),

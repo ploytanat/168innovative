@@ -5,6 +5,12 @@ import { resolveLegacyProductRedirect } from "@/app/lib/seo/legacy-redirects"
 export async function proxy(request: NextRequest) {
   const { pathname, searchParams } = request.nextUrl
 
+  // Model codes are often typed in capitals (/categories/spout/HL050D); product slugs are lowercase.
+  const productPath = pathname.match(/^(\/en)?\/categories\/[^/]+\/[^/]+$/)
+  if (productPath && pathname !== pathname.toLowerCase()) {
+    return NextResponse.redirect(new URL(pathname.toLowerCase() + request.nextUrl.search, request.url), { status: 301 })
+  }
+
   if (pathname === "/index" || pathname === "/index.html") {
     return NextResponse.redirect(new URL("/", request.url), { status: 301 })
   }

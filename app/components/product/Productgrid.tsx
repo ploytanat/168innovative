@@ -32,6 +32,10 @@ const i18n = {
     noProducts: "ไม่พบสินค้า",
     emptyHint: "ลองค้นหาด้วยคำอื่น หรือ ",
     clearFilters: "ล้างตัวกรอง",
+    colours: (n: number) => `${n} สี`,
+    formats: (n: number) => `${n} รูปแบบ`,
+    single: "แบบเดียว",
+    noImage: "ยังไม่มีรูป",
   },
   en: {
     searchPlaceholder: "Search products...",
@@ -44,6 +48,10 @@ const i18n = {
     noProducts: "No products found",
     emptyHint: "Try another keyword or ",
     clearFilters: "Clear filters",
+    colours: (n: number) => `${n} colours`,
+    formats: (n: number) => `${n} formats`,
+    single: "Single option",
+    noImage: "No photo yet",
   },
 } as const
 
@@ -219,7 +227,7 @@ export default function ProductGrid({
                         className="flex h-full items-center justify-center type-meta"
                         style={{ color: HOME.inkSoft }}
                       >
-                        No Image
+                        {t.noImage}
                       </div>
                     )}
                     <span
@@ -230,18 +238,42 @@ export default function ProductGrid({
                       <ArrowRight className="h-3.5 w-3.5 sm:h-4 sm:w-4" strokeWidth={2.5} />
                     </span>
                   </div>
-                  <h2
-                    className="catalog-product-name mt-4 line-clamp-2 font-semibold"
-                    style={{ color: HOME.ink }}
-                  >
-                    {product.name}
-                  </h2>
+                  {product.card ? (
+                    <div className="catalog-card-summary">
+                      {/* Model code leads: it is what buyers compare; the full name stays for screen readers. */}
+                      <h2 className="catalog-product-name catalog-card-model">
+                        <span className="sr-only">{product.name}: </span>{product.card.model}
+                      </h2>
+                      {product.card.facts ? <p className="catalog-card-facts">{product.card.facts}</p> : null}
+                      <p className="catalog-card-options">
+                        {product.card.colours > 1 ? (
+                          // Up to six colour dots, then "+N"; the list is spelled out for screen readers.
+                          <span className="catalog-card-swatches" title={product.card.swatches.map(s => s.name).join(", ")}>
+                            <span className="sr-only">{t.colours(product.card.colours)}: {product.card.swatches.map(s => s.name).join(", ")}</span>
+                            {product.card.swatches.slice(0, 6).map(s => (
+                              <span key={s.name} className="catalog-card-swatch" style={{ background: s.hex || "#d5dde6" }} aria-hidden="true" />
+                            ))}
+                            {product.card.colours > 6 ? <span className="catalog-card-swatch-more" aria-hidden="true">+{product.card.colours - 6}</span> : null}
+                          </span>
+                        ) : null}
+                        {product.card.formats > 1 ? <span>{t.formats(product.card.formats)}</span> : null}
+                        {product.card.colours <= 1 && product.card.formats <= 1 ? <span>{t.single}</span> : null}
+                      </p>
+                    </div>
+                  ) : (
+                    <h2
+                      className="catalog-product-name mt-4 line-clamp-2 font-semibold"
+                      style={{ color: HOME.ink }}
+                    >
+                      {product.name}
+                    </h2>
+                  )}
                 </Link>
-                <dl className="catalog-card-specs">
+                {!product.card && <dl className="catalog-card-specs">
                   {product.specs.filter(spec => !/^(model|รุ่น|รหัสสินค้า|applications?|การใช้งาน)$/i.test(spec.label.trim()) && spec.value.trim()).slice(0, 2).map(spec => (
                     <div key={spec.label}><dt>{spec.label}</dt><dd>{spec.value}</dd></div>
                   ))}
-                </dl>
+                </dl>}
                 <SaveProductButton product={product} locale={locale} />
               </li>
             )

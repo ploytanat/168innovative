@@ -190,7 +190,7 @@ const getSitemapData = unstable_cache(
       whyLastModified,
     }
   },
-  ["sitemap-data-v2"],
+  ["sitemap-data-v6"],
   { revalidate: 21600, tags: ["articles", "categories", "company", "products"] }
 )
 

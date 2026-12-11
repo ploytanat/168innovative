@@ -45,6 +45,7 @@ export default function CategoryProductsSection({
           currentPage={currentPage}
           totalPages={totalPages}
           basePath={basePath}
+          locale={locale}
         />
       ) : null}
     </section>

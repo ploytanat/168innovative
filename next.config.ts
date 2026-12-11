@@ -1,4 +1,6 @@
 import type { NextConfig } from "next";
+// Retired WordPress `product` URLs -> catalog groups. Built by scripts/build_legacy_redirects.py.
+import legacyProductRedirects from "./data/catalog/legacy-redirects.json";
 
 const nextConfig: NextConfig = {
   images: {
@@ -28,6 +30,7 @@ const nextConfig: NextConfig = {
         destination: 'https://168innovative.co.th/:path*',
         permanent: true,
       },
+      ...legacyProductRedirects.map((r) => ({ ...r, permanent: true })),
     ];
   },
 };

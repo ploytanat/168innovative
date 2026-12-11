@@ -1,0 +1,39 @@
+{
+  "colors": {
+    "ขาว": ["#F7F7F4", "White"],
+    "ครีม": ["#F3EAD3", "Cream"],
+    "เบจ": ["#E3D3B6", "Beige"],
+    "ดำ": ["#1F1F1F", "Black"],
+    "แดง": ["#C8282E", "Red"],
+    "ชมพู": ["#E9A3B8", "Pink"],
+    "ชมพูอ่อน": ["#F4CAD6", "Light pink"],
+    "ชมพูเข้ม": ["#D45C86", "Dark pink"],
+    "บานเย็นเข้ม": ["#B0247A", "Deep magenta"],
+    "ม่วง": ["#A58CCB", "Purple"],
+    "ม่วงแดง": ["#8E2F63", "Plum"],
+    "ฟ้า": ["#8EC6E2", "Light blue"],
+    "เขียว": ["#4E9A4A", "Green"],
+    "เขียวอ่อน": ["#A8D58F", "Light green"],
+    "เหลือง": ["#F2D04A", "Yellow"],
+    "ส้ม": ["#EE8A35", "Orange"],
+    "น้ำตาล": ["#8A5A3B", "Brown"],
+    "น้ำตาลเข้ม": ["#5A3824", "Dark brown"],
+    "น้ำตาลเข้มอมแดง": ["#6B2E22", "Reddish brown"],
+    "ฝาม่วง ตัวขาว": ["#A58CCB", "Purple cap, white body"]
+  },
+  "forms": {
+    "ประกอบฝา": "Assembled with cap",
+    "เฉพาะฝา (CAP)": "Cap only",
+    "เฉพาะตัว (SPOUT)": "Spout only",
+    "ประกอบฝา (คอ 1 ชั้น)": "Assembled with cap (single-layer neck)",
+    "ประกอบฝา (คอ 2 ชั้น)": "Assembled with cap (double-layer neck)",
+    "เฉพาะฝา (CAP) (คอ 2 ชั้น)": "Cap only (double-layer neck)",
+    "เฉพาะตัว (SPOUT) (คอ 2 ชั้น)": "Spout only (double-layer neck)",
+    "ประกอบฝา (ไม่มีแปรง)": "Assembled with cap (no brush)",
+    "ประกอบฝา (ไม่มีเกลียว)": "Assembled with cap (no thread)",
+    "ปลายแปรงจุกลิป": "Lip applicator tip",
+    "ปลายแปรงมาสคาร่า": "Mascara brush tip",
+    "ปลายแปรงหัวใจ": "Heart-shaped applicator tip",
+    "ปลายแปรงพู่กัน": "Fine brush tip"
+  }
+}

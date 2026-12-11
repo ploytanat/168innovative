@@ -65,6 +65,12 @@ export type ProductSpecView = {
 }
 
 export type ProductView = {
+  catalog?: import('../catalog').CatalogData
+  /** Search title/description written for this product (catalog groups); falls back to name/description. */
+  seo?: { title: string; description: string; index: boolean }
+  /** Listing-card facts for catalog groups: model code, size/material line, option counts. */
+  card?: { model: string; facts: string; colours: number; formats: number; swatches: { name: string; hex?: string }[] }
+  modified?: string
   colors?: ProductColorView[]
   id: string
   slug: string

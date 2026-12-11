@@ -1,4 +1,4 @@
-import ProductSummary, { ProductDescription } from "@/app/components/product/ProductSummary"
+import ProductPurchase from "@/app/components/product/ProductPurchase"
 export const revalidate = 21600
 
 import type { Metadata } from "next"
@@ -10,7 +10,6 @@ import {
   ChevronRight,
 } from "lucide-react"
 
-import ProductImageGallery from "@/app/components/product/ProductImageGallery"
 import { SITE_URL, withSiteUrl } from "@/app/config/site"
 import Breadcrumb from "@/app/components/ui/Breadcrumb"
 import FaqSection from "@/app/components/ui/FaqSection"
@@ -79,24 +78,26 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   }
 
   const canonicalPath = `/categories/${slug}/${productSlug}`
-  const description = buildProductDescription(
-    product.name,
-    category?.name,
-    product.description
-  )
+  const description =
+    product.seo?.description ||
+    buildProductDescription(
+      product.name,
+      category?.name,
+      product.description
+    )
   const keywords = [
     product.name,
     `${product.name} OEM`,
-    `${product.name} โรงงาน`,
     category?.name,
     "168 Innovative",
     "168 Innovative Co., Ltd.",
     "บรรจุภัณฑ์เครื่องสำอาง",
   ].filter(Boolean) as string[]
-  const shouldIndex = shouldIndexProduct(product)
+  const shouldIndex = shouldIndexProduct(product) && product.seo?.index !== false
+  const seoTitle = product.seo?.title || product.name
 
   return {
-    title: product.name,
+    title: seoTitle,
     description,
     keywords,
     alternates: {
@@ -109,7 +110,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     openGraph: {
       type: "website",
       url: `${SITE_URL}${canonicalPath}`,
-      title: `${product.name} | 168 Innovative`,
+      title: `${seoTitle} | 168 Innovative`,
       description,
       siteName: "168 Innovative",
       images: [
@@ -121,7 +122,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     },
     twitter: {
       card: "summary_large_image",
-      title: `${product.name} | 168 Innovative`,
+      title: `${seoTitle} | 168 Innovative`,
       description,
       images: [withSiteUrl(product.image.src)],
     },
@@ -219,22 +220,7 @@ export default async function ProductDetailPage({ params }: Props) {
           ]}
         />
 
-        <div className="product-detail-layout">
-          <div className="product-detail-visual">
-            <ProductImageGallery
-              key={product.id}
-              colors={product.colors}
-              src={product.image.src}
-              alt={product.image.alt}
-            />
-            <ProductDescription product={product} locale={locale} />
-
-
-          </div>
-
-          <ProductSummary product={product} locale={locale} />
-
-        </div>
+        <ProductPurchase key={product.id} product={product} locale={locale} />
 
         {product.contentHtml && hasDistinctContent ? (
           <RichTextSection

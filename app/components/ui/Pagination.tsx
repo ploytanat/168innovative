@@ -7,6 +7,7 @@ interface Props {
   currentPage: number
   totalPages: number
   basePath: string
+  locale?: "th" | "en"
 }
 
 function generatePages(current: number, total: number): (number | "...")[] {
@@ -67,20 +68,22 @@ function DisabledBadge({ label }: { label: ReactNode }) {
   )
 }
 
-export default function Pagination({ currentPage, totalPages, basePath }: Props) {
+export default function Pagination({ currentPage, totalPages, basePath, locale = "en" }: Props) {
   if (totalPages <= 1) return null
+  const prev = locale === "th" ? "ก่อนหน้า" : "Previous"
+  const next = locale === "th" ? "ถัดไป" : "Next"
 
   const pages = generatePages(currentPage, totalPages)
 
   return (
     <nav
       className="mt-12 flex flex-wrap items-center justify-center gap-2"
-      aria-label="Pagination"
+      aria-label={locale === "th" ? "เปลี่ยนหน้า" : "Pagination"}
     >
       {currentPage > 1 ? (
-        <PageLink href={`${basePath}?page=${currentPage - 1}`} label="Previous" />
+        <PageLink href={`${basePath}?page=${currentPage - 1}`} label={prev} />
       ) : (
-        <DisabledBadge label="Previous" />
+        <DisabledBadge label={prev} />
       )}
 
       <div className="inline-flex flex-wrap items-center justify-center gap-2">
@@ -105,9 +108,9 @@ export default function Pagination({ currentPage, totalPages, basePath }: Props)
       </div>
 
       {currentPage < totalPages ? (
-        <PageLink href={`${basePath}?page=${currentPage + 1}`} label="Next" />
+        <PageLink href={`${basePath}?page=${currentPage + 1}`} label={next} />
       ) : (
-        <DisabledBadge label="Next" />
+        <DisabledBadge label={next} />
       )}
     </nav>
   )

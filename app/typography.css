@@ -37,7 +37,7 @@ body { font-family: var(--type-family); font-size: var(--type-body); line-height
 .site-frame :is(.showroom-section-heading > a,.studio-entry,.about-story summary) { font-size: var(--type-body); line-height: 1.7; font-weight: 500; }
 .site-frame :is(.site-navigation-links > li > a,.site-navigation-links > li > button,.mobile-navigation-panel a,.mobile-navigation-panel button,.nav-category-link) { font-size: var(--type-body); line-height: 1.6; }
 .site-frame :is(.nav-language,.nav-language span,.nav-menu-toggle span,.site-breadcrumb a,.site-breadcrumb span) { font-size: var(--type-meta); line-height: 1.6; font-weight: 500; }
-.site-frame :is(.catalog-category-card h2,.showroom-category-name h3,.showroom-product-card > p,.catalog-product-name,.studio-preview-caption h3) { font-size: var(--type-card); line-height: 1.65; font-weight: 600; }
+.site-frame :is(.catalog-category-card h2,.category-index-name,.showroom-category-name h3,.showroom-product-card > p,.catalog-product-name,.studio-preview-caption h3) { font-size: var(--type-card); line-height: 1.65; font-weight: 600; }
 .site-frame :is(.showroom-why-item h3,.about-service-list h3,.studio-brief-title h3) { font-size: var(--type-subtitle); line-height: 1.5; font-weight: 600; }
 .site-frame :is(.showroom-why-item > p,.about-service-list p,.catalog-category-card p,.about-service-context > p,.about-story > p,.about-contact-details p,.studio-controls > label,.studio-controls legend,.studio-modes label) { font-size: var(--type-body); line-height: var(--type-leading-body); }
 .site-frame :is(.showroom-benefits li,.showroom-visual-heading,.showroom-visual figcaption,.showroom-custom-note span,.showroom-custom-note strong,.product-proof-specs,.product-proof-specs dt,.product-proof-specs dd,.studio-note,.studio-feedback,.studio-preview-caption span,.studio-brief-title > span,.studio-controls > label > span,.about-identity > span,.about-contact-details span) { font-size: var(--type-meta); line-height: 1.7; }
@@ -72,6 +72,7 @@ body { font-family: var(--type-family); font-size: var(--type-body); line-height
 .site-frame .rich-content :is(h5,h6)[style] { font-size: var(--type-card) !important; }
 .site-frame :is(.save-product-button,.save-product-notice,.shortlist-hint,.shortlist-status,.shortlist-table-scroll th,.shortlist-table-scroll td) { font-size: var(--type-meta); line-height: 1.7; }
 .site-frame .shortlist-header h2 { font-size: var(--type-subtitle); line-height: 1.5; }
+.site-frame .category-index-ask h2 { font-size: var(--type-subtitle); line-height: 1.5; }
 .site-frame .shortlist-comparison h3 { font-size: var(--type-card); line-height: 1.5; }
 .site-frame .shortlist-header h2 > span { font-size: var(--type-body); font-weight: 400; }
 .site-frame .shortlist-product { font-weight: 500; }

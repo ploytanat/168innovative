@@ -4,12 +4,14 @@ import Image from 'next/image'
 import type { ProductColorView } from '@/app/lib/product-colors'
 import { useState, useEffect, useRef } from 'react'
 import { usePathname } from 'next/navigation'
-import { X, ZoomIn } from 'lucide-react'
+import { ChevronLeft, ChevronRight, X, ZoomIn } from 'lucide-react'
 import { COLORS, GLASS, SOFT_IMAGE_BG_ALT } from '@/app/components/ui/designSystem'
 
-interface Props { src: string; alt: string; colors?: ProductColorView[] }
+/** Optional prev/next stepping (e.g. through colour photos); arrows show only when given. */
+export type GalleryNav = { prev: () => void; next: () => void }
+interface Props { src: string; alt: string; colors?: ProductColorView[]; nav?: GalleryNav }
 
-export default function ProductImageGallery({ src, alt, colors = [] }: Props) {
+export default function ProductImageGallery({ src, alt, colors = [], nav }: Props) {
   const [selectedId, setSelectedId] = useState<string | null>(null)
   const [failedImage, setFailedImage] = useState<string | null>(null)
   const selected = colors.find(color => color.id === selectedId)
@@ -37,7 +39,7 @@ export default function ProductImageGallery({ src, alt, colors = [] }: Props) {
 
   return (
     <>
-      <div className="product-gallery mx-auto flex h-fit w-full min-w-0 justify-center lg:sticky lg:top-28">
+      <div className="product-gallery mx-auto flex h-fit w-full min-w-0 justify-center lg:sticky lg:top-28" data-nav={nav ? '' : undefined}>
         <button
           ref={triggerRef}
           type="button"
@@ -51,6 +53,10 @@ export default function ProductImageGallery({ src, alt, colors = [] }: Props) {
             <ZoomIn className="h-5 w-5" style={{ color: COLORS.dark }} />
           </span>
         </button>
+        {nav && <>
+          <button type="button" className="product-gallery-arrow" data-dir="prev" onClick={nav.prev} aria-label={isEn ? 'Previous image' : 'รูปก่อนหน้า'}><ChevronLeft size={20} strokeWidth={1.75} aria-hidden="true" /></button>
+          <button type="button" className="product-gallery-arrow" data-dir="next" onClick={nav.next} aria-label={isEn ? 'Next image' : 'รูปถัดไป'}><ChevronRight size={20} strokeWidth={1.75} aria-hidden="true" /></button>
+        </>}
       </div>
       {colors.length > 0 && <fieldset className="product-color-picker">
         <legend>{isEn ? 'Colour' : 'สีสินค้า'}</legend>

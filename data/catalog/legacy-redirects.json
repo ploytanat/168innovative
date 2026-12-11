@@ -1,0 +1,794 @@
+[
+ {
+  "source": "/categories/ball-chain/ball-chain-decorative",
+  "destination": "/categories"
+ },
+ {
+  "source": "/en/categories/ball-chain/ball-chain-decorative",
+  "destination": "/en/categories"
+ },
+ {
+  "source": "/categories/dispensing-press-cap/q20-04",
+  "destination": "/categories"
+ },
+ {
+  "source": "/en/categories/dispensing-press-cap/q20-04",
+  "destination": "/en/categories"
+ },
+ {
+  "source": "/categories/soap-bag/soap-bag-110",
+  "destination": "/categories"
+ },
+ {
+  "source": "/en/categories/soap-bag/soap-bag-110",
+  "destination": "/en/categories"
+ },
+ {
+  "source": "/categories/plastic-handle/spout-md11",
+  "destination": "/categories"
+ },
+ {
+  "source": "/en/categories/plastic-handle/spout-md11",
+  "destination": "/en/categories"
+ },
+ {
+  "source": "/categories/spout/spout-sm45",
+  "destination": "/categories/spout"
+ },
+ {
+  "source": "/en/categories/spout/spout-sm45",
+  "destination": "/en/categories/spout"
+ },
+ {
+  "source": "/categories/spout/spout-sm70",
+  "destination": "/categories/spout"
+ },
+ {
+  "source": "/en/categories/spout/spout-sm70",
+  "destination": "/en/categories/spout"
+ },
+ {
+  "source": "/categories/spout/spout-sm68",
+  "destination": "/categories/spout"
+ },
+ {
+  "source": "/en/categories/spout/spout-sm68",
+  "destination": "/en/categories/spout"
+ },
+ {
+  "source": "/categories/plastic-handle/spout-sm38-1",
+  "destination": "/categories"
+ },
+ {
+  "source": "/en/categories/plastic-handle/spout-sm38-1",
+  "destination": "/en/categories"
+ },
+ {
+  "source": "/categories/spout/spout-sm58-pp",
+  "destination": "/categories/spout"
+ },
+ {
+  "source": "/en/categories/spout/spout-sm58-pp",
+  "destination": "/en/categories/spout"
+ },
+ {
+  "source": "/categories/spout/spout-sm18-pp",
+  "destination": "/categories/spout"
+ },
+ {
+  "source": "/en/categories/spout/spout-sm18-pp",
+  "destination": "/en/categories/spout"
+ },
+ {
+  "source": "/categories/spout/spout-sm02-pp",
+  "destination": "/categories/spout"
+ },
+ {
+  "source": "/en/categories/spout/spout-sm02-pp",
+  "destination": "/en/categories/spout"
+ },
+ {
+  "source": "/categories/spout/spout-sm10",
+  "destination": "/categories/spout"
+ },
+ {
+  "source": "/en/categories/spout/spout-sm10",
+  "destination": "/en/categories/spout"
+ },
+ {
+  "source": "/categories/spout/spout-sm17",
+  "destination": "/categories/spout"
+ },
+ {
+  "source": "/en/categories/spout/spout-sm17",
+  "destination": "/en/categories/spout"
+ },
+ {
+  "source": "/categories/spout/spout-sm19",
+  "destination": "/categories/spout"
+ },
+ {
+  "source": "/en/categories/spout/spout-sm19",
+  "destination": "/en/categories/spout"
+ },
+ {
+  "source": "/categories/spout/spout-sm08",
+  "destination": "/categories/spout"
+ },
+ {
+  "source": "/en/categories/spout/spout-sm08",
+  "destination": "/en/categories/spout"
+ },
+ {
+  "source": "/categories/spout/spout-sm06",
+  "destination": "/categories/spout"
+ },
+ {
+  "source": "/en/categories/spout/spout-sm06",
+  "destination": "/en/categories/spout"
+ },
+ {
+  "source": "/categories/spout/spout-sm51",
+  "destination": "/categories/spout"
+ },
+ {
+  "source": "/en/categories/spout/spout-sm51",
+  "destination": "/en/categories/spout"
+ },
+ {
+  "source": "/categories/spout/spout-sm04-a",
+  "destination": "/categories/spout"
+ },
+ {
+  "source": "/en/categories/spout/spout-sm04-a",
+  "destination": "/en/categories/spout"
+ },
+ {
+  "source": "/categories/spout/spout-sm04",
+  "destination": "/categories/spout"
+ },
+ {
+  "source": "/en/categories/spout/spout-sm04",
+  "destination": "/en/categories/spout"
+ },
+ {
+  "source": "/categories/spout/spout-sm65",
+  "destination": "/categories/spout"
+ },
+ {
+  "source": "/en/categories/spout/spout-sm65",
+  "destination": "/en/categories/spout"
+ },
+ {
+  "source": "/categories/spout/spout-sm12",
+  "destination": "/categories/spout"
+ },
+ {
+  "source": "/en/categories/spout/spout-sm12",
+  "destination": "/en/categories/spout"
+ },
+ {
+  "source": "/categories/spout/spout-sm48",
+  "destination": "/categories/spout"
+ },
+ {
+  "source": "/en/categories/spout/spout-sm48",
+  "destination": "/en/categories/spout"
+ },
+ {
+  "source": "/categories/spout/spout-sm14",
+  "destination": "/categories/spout"
+ },
+ {
+  "source": "/en/categories/spout/spout-sm14",
+  "destination": "/en/categories/spout"
+ },
+ {
+  "source": "/categories/spout/spout-sm50",
+  "destination": "/categories/spout"
+ },
+ {
+  "source": "/en/categories/spout/spout-sm50",
+  "destination": "/en/categories/spout"
+ },
+ {
+  "source": "/categories/spout/spout-sm67",
+  "destination": "/categories/spout"
+ },
+ {
+  "source": "/en/categories/spout/spout-sm67",
+  "destination": "/en/categories/spout"
+ },
+ {
+  "source": "/categories/spout/spout-sm18-b",
+  "destination": "/categories/spout"
+ },
+ {
+  "source": "/en/categories/spout/spout-sm18-b",
+  "destination": "/en/categories/spout"
+ },
+ {
+  "source": "/categories/spout/spout-sm18-a",
+  "destination": "/categories/spout"
+ },
+ {
+  "source": "/en/categories/spout/spout-sm18-a",
+  "destination": "/en/categories/spout"
+ },
+ {
+  "source": "/categories/spout/spout-sm58-c",
+  "destination": "/categories/spout"
+ },
+ {
+  "source": "/en/categories/spout/spout-sm58-c",
+  "destination": "/en/categories/spout"
+ },
+ {
+  "source": "/categories/spout/spout-sm58-a",
+  "destination": "/categories/spout"
+ },
+ {
+  "source": "/en/categories/spout/spout-sm58-a",
+  "destination": "/en/categories/spout"
+ },
+ {
+  "source": "/categories/spout/spout-sm64",
+  "destination": "/categories/spout"
+ },
+ {
+  "source": "/en/categories/spout/spout-sm64",
+  "destination": "/en/categories/spout"
+ },
+ {
+  "source": "/categories/spout/spout-sm02",
+  "destination": "/categories/spout"
+ },
+ {
+  "source": "/en/categories/spout/spout-sm02",
+  "destination": "/en/categories/spout"
+ },
+ {
+  "source": "/categories/spout/spout-sm30",
+  "destination": "/categories/spout"
+ },
+ {
+  "source": "/en/categories/spout/spout-sm30",
+  "destination": "/en/categories/spout"
+ },
+ {
+  "source": "/categories/spout/spout-sm29",
+  "destination": "/categories/spout"
+ },
+ {
+  "source": "/en/categories/spout/spout-sm29",
+  "destination": "/en/categories/spout"
+ },
+ {
+  "source": "/categories/spout/spout-sm59",
+  "destination": "/categories/spout"
+ },
+ {
+  "source": "/en/categories/spout/spout-sm59",
+  "destination": "/en/categories/spout"
+ },
+ {
+  "source": "/categories/lipstick-packaging/spout-sm55-d",
+  "destination": "/categories"
+ },
+ {
+  "source": "/en/categories/lipstick-packaging/spout-sm55-d",
+  "destination": "/en/categories"
+ },
+ {
+  "source": "/categories/spout/spout-sm55-c",
+  "destination": "/categories/spout"
+ },
+ {
+  "source": "/en/categories/spout/spout-sm55-c",
+  "destination": "/en/categories/spout"
+ },
+ {
+  "source": "/categories/spout/spout-sm55-b",
+  "destination": "/categories/spout"
+ },
+ {
+  "source": "/en/categories/spout/spout-sm55-b",
+  "destination": "/en/categories/spout"
+ },
+ {
+  "source": "/categories/spout/spout-sm55-a",
+  "destination": "/categories/spout"
+ },
+ {
+  "source": "/en/categories/spout/spout-sm55-a",
+  "destination": "/en/categories/spout"
+ },
+ {
+  "source": "/categories/spout/spout-sm66",
+  "destination": "/categories/spout"
+ },
+ {
+  "source": "/en/categories/spout/spout-sm66",
+  "destination": "/en/categories/spout"
+ },
+ {
+  "source": "/categories/spout/spout-sm63",
+  "destination": "/categories/spout"
+ },
+ {
+  "source": "/en/categories/spout/spout-sm63",
+  "destination": "/en/categories/spout"
+ },
+ {
+  "source": "/categories/spout/spout-sm26",
+  "destination": "/categories/spout"
+ },
+ {
+  "source": "/en/categories/spout/spout-sm26",
+  "destination": "/en/categories/spout"
+ },
+ {
+  "source": "/categories/spout/spout-sm60",
+  "destination": "/categories/spout"
+ },
+ {
+  "source": "/en/categories/spout/spout-sm60",
+  "destination": "/en/categories/spout"
+ },
+ {
+  "source": "/categories/spout/spout-sm27",
+  "destination": "/categories/spout"
+ },
+ {
+  "source": "/en/categories/spout/spout-sm27",
+  "destination": "/en/categories/spout"
+ },
+ {
+  "source": "/categories/spout/spout-sm01",
+  "destination": "/categories/spout"
+ },
+ {
+  "source": "/en/categories/spout/spout-sm01",
+  "destination": "/en/categories/spout"
+ },
+ {
+  "source": "/categories/spout/spout-sm24",
+  "destination": "/categories/spout"
+ },
+ {
+  "source": "/en/categories/spout/spout-sm24",
+  "destination": "/en/categories/spout"
+ },
+ {
+  "source": "/categories/lipstick-packaging/lipgloss-tube-w155-h99-9ml",
+  "destination": "/categories"
+ },
+ {
+  "source": "/en/categories/lipstick-packaging/lipgloss-tube-w155-h99-9ml",
+  "destination": "/en/categories"
+ },
+ {
+  "source": "/categories/plastic-handle/plastic-rail-77-length",
+  "destination": "/categories"
+ },
+ {
+  "source": "/en/categories/plastic-handle/plastic-rail-77-length",
+  "destination": "/en/categories"
+ },
+ {
+  "source": "/categories/plastic-handle/plastic-rail-b",
+  "destination": "/categories"
+ },
+ {
+  "source": "/en/categories/plastic-handle/plastic-rail-b",
+  "destination": "/en/categories"
+ },
+ {
+  "source": "/categories/plastic-handle/plastic-handle-s",
+  "destination": "/categories"
+ },
+ {
+  "source": "/en/categories/plastic-handle/plastic-handle-s",
+  "destination": "/en/categories"
+ },
+ {
+  "source": "/categories/plastic-handle/plastic-handle-m",
+  "destination": "/categories"
+ },
+ {
+  "source": "/en/categories/plastic-handle/plastic-handle-m",
+  "destination": "/en/categories"
+ },
+ {
+  "source": "/categories/spout/coffee-bag-valve-hl-ta-5-1-18-9-mm",
+  "destination": "/categories/spout"
+ },
+ {
+  "source": "/en/categories/spout/coffee-bag-valve-hl-ta-5-1-18-9-mm",
+  "destination": "/en/categories/spout"
+ },
+ {
+  "source": "/categories/spout/plastic-spout-hl260d-26mm",
+  "destination": "/categories/spout"
+ },
+ {
+  "source": "/en/categories/spout/plastic-spout-hl260d-26mm",
+  "destination": "/en/categories/spout"
+ },
+ {
+  "source": "/categories/spout/plastic-spout-hl330-33mm",
+  "destination": "/categories/spout/hl330"
+ },
+ {
+  "source": "/en/categories/spout/plastic-spout-hl330-33mm",
+  "destination": "/en/categories/spout/hl330"
+ },
+ {
+  "source": "/categories/spout/plastic-spout-hl220-22mm",
+  "destination": "/categories/spout"
+ },
+ {
+  "source": "/en/categories/spout/plastic-spout-hl220-22mm",
+  "destination": "/en/categories/spout"
+ },
+ {
+  "source": "/categories/spout/plastic-spout-hl220-set-22mm",
+  "destination": "/categories/spout"
+ },
+ {
+  "source": "/en/categories/spout/plastic-spout-hl220-set-22mm",
+  "destination": "/en/categories/spout"
+ },
+ {
+  "source": "/categories/spout/plastic-spout-hl220-1-22mm",
+  "destination": "/categories/spout"
+ },
+ {
+  "source": "/en/categories/spout/plastic-spout-hl220-1-22mm",
+  "destination": "/en/categories/spout"
+ },
+ {
+  "source": "/categories/spout/plastic-spout-hl220d-22mm",
+  "destination": "/categories/spout/hl220d"
+ },
+ {
+  "source": "/en/categories/spout/plastic-spout-hl220d-22mm",
+  "destination": "/en/categories/spout/hl220d"
+ },
+ {
+  "source": "/categories/spout/plastic-spout-hl200-20mm",
+  "destination": "/categories/spout"
+ },
+ {
+  "source": "/en/categories/spout/plastic-spout-hl200-20mm",
+  "destination": "/en/categories/spout"
+ },
+ {
+  "source": "/categories/spout/plastic-spout-hl200d-20mm",
+  "destination": "/categories/spout/hl200d"
+ },
+ {
+  "source": "/en/categories/spout/plastic-spout-hl200d-20mm",
+  "destination": "/en/categories/spout/hl200d"
+ },
+ {
+  "source": "/categories/spout/plastic-spout-hl160d-16mm",
+  "destination": "/categories/spout/hl160d"
+ },
+ {
+  "source": "/en/categories/spout/plastic-spout-hl160d-16mm",
+  "destination": "/en/categories/spout/hl160d"
+ },
+ {
+  "source": "/categories/spout/plastic-spout-hl160w-16mm",
+  "destination": "/categories/spout/hl160w"
+ },
+ {
+  "source": "/en/categories/spout/plastic-spout-hl160w-16mm",
+  "destination": "/en/categories/spout/hl160w"
+ },
+ {
+  "source": "/categories/spout/plastic-spout-hl160d-1-16mm",
+  "destination": "/categories/spout/hl160d"
+ },
+ {
+  "source": "/en/categories/spout/plastic-spout-hl160d-1-16mm",
+  "destination": "/en/categories/spout/hl160d"
+ },
+ {
+  "source": "/categories/spout/plastic-spout-hl150d-15mm",
+  "destination": "/categories/spout/hl150d"
+ },
+ {
+  "source": "/en/categories/spout/plastic-spout-hl150d-15mm",
+  "destination": "/en/categories/spout/hl150d"
+ },
+ {
+  "source": "/categories/spout/plastic-spout-hl150w-15mm",
+  "destination": "/categories/spout/hl150w"
+ },
+ {
+  "source": "/en/categories/spout/plastic-spout-hl150w-15mm",
+  "destination": "/en/categories/spout/hl150w"
+ },
+ {
+  "source": "/categories/spout/plastic-spout-hl150f-15mm",
+  "destination": "/categories/spout"
+ },
+ {
+  "source": "/en/categories/spout/plastic-spout-hl150f-15mm",
+  "destination": "/en/categories/spout"
+ },
+ {
+  "source": "/categories/spout/plastic-spout-hl140-14mm",
+  "destination": "/categories/spout"
+ },
+ {
+  "source": "/en/categories/spout/plastic-spout-hl140-14mm",
+  "destination": "/en/categories/spout"
+ },
+ {
+  "source": "/categories/spout/plastic-spout-hl130d-a-13mm",
+  "destination": "/categories/spout/hl130d"
+ },
+ {
+  "source": "/en/categories/spout/plastic-spout-hl130d-a-13mm",
+  "destination": "/en/categories/spout/hl130d"
+ },
+ {
+  "source": "/categories/spout/plastic-spout-hl130d-13mm",
+  "destination": "/categories/spout/hl130d"
+ },
+ {
+  "source": "/en/categories/spout/plastic-spout-hl130d-13mm",
+  "destination": "/en/categories/spout/hl130d"
+ },
+ {
+  "source": "/categories/spout/plastic-spout-hl130w-13mm",
+  "destination": "/categories/spout/hl130w"
+ },
+ {
+  "source": "/en/categories/spout/plastic-spout-hl130w-13mm",
+  "destination": "/en/categories/spout/hl130w"
+ },
+ {
+  "source": "/categories/spout/plastic-spout-hl100w-10mm",
+  "destination": "/categories/spout"
+ },
+ {
+  "source": "/en/categories/spout/plastic-spout-hl100w-10mm",
+  "destination": "/en/categories/spout"
+ },
+ {
+  "source": "/categories/spout/plastic-spout-hl100sm-10mm",
+  "destination": "/categories/spout"
+ },
+ {
+  "source": "/en/categories/spout/plastic-spout-hl100sm-10mm",
+  "destination": "/en/categories/spout"
+ },
+ {
+  "source": "/categories/spout/plastic-spout-hl100sl-10mm",
+  "destination": "/categories/spout"
+ },
+ {
+  "source": "/en/categories/spout/plastic-spout-hl100sl-10mm",
+  "destination": "/en/categories/spout"
+ },
+ {
+  "source": "/categories/spout/plastic-spout-hl100s-10mm",
+  "destination": "/categories/spout/hl100s"
+ },
+ {
+  "source": "/en/categories/spout/plastic-spout-hl100s-10mm",
+  "destination": "/en/categories/spout/hl100s"
+ },
+ {
+  "source": "/categories/spout/plastic-spout-hl096f-9-6mm",
+  "destination": "/categories/spout"
+ },
+ {
+  "source": "/en/categories/spout/plastic-spout-hl096f-9-6mm",
+  "destination": "/en/categories/spout"
+ },
+ {
+  "source": "/categories/spout/plastic-spout-hl096d-9-6mm",
+  "destination": "/categories/spout/hl096d"
+ },
+ {
+  "source": "/en/categories/spout/plastic-spout-hl096d-9-6mm",
+  "destination": "/en/categories/spout/hl096d"
+ },
+ {
+  "source": "/categories/spout/plastic-spout-hl096-9-6mm",
+  "destination": "/categories/spout"
+ },
+ {
+  "source": "/en/categories/spout/plastic-spout-hl096-9-6mm",
+  "destination": "/en/categories/spout"
+ },
+ {
+  "source": "/categories/spout/plastic-spout-hl086dl-8-6mm-ldpe",
+  "destination": "/categories/spout"
+ },
+ {
+  "source": "/en/categories/spout/plastic-spout-hl086dl-8-6mm-ldpe",
+  "destination": "/en/categories/spout"
+ },
+ {
+  "source": "/categories/spout/plastic-spout-hl086m-8-6mm",
+  "destination": "/categories/spout/hl086m"
+ },
+ {
+  "source": "/en/categories/spout/plastic-spout-hl086m-8-6mm",
+  "destination": "/en/categories/spout/hl086m"
+ },
+ {
+  "source": "/categories/spout/plastic-spout-hl086d-8-6mm",
+  "destination": "/categories/spout/hl086d"
+ },
+ {
+  "source": "/en/categories/spout/plastic-spout-hl086d-8-6mm",
+  "destination": "/en/categories/spout/hl086d"
+ },
+ {
+  "source": "/categories/spout/plastic-spout-hl086s-8-6mm",
+  "destination": "/categories/spout/hl086s"
+ },
+ {
+  "source": "/en/categories/spout/plastic-spout-hl086s-8-6mm",
+  "destination": "/en/categories/spout/hl086s"
+ },
+ {
+  "source": "/categories/spout/plastic-spout-rd124-8-6mm",
+  "destination": "/categories/spout"
+ },
+ {
+  "source": "/en/categories/spout/plastic-spout-rd124-8-6mm",
+  "destination": "/en/categories/spout"
+ },
+ {
+  "source": "/categories/spout/plastic-spout-hl086h-8-6mm",
+  "destination": "/categories/spout"
+ },
+ {
+  "source": "/en/categories/spout/plastic-spout-hl086h-8-6mm",
+  "destination": "/en/categories/spout"
+ },
+ {
+  "source": "/categories/spout/plastic-spout-hl086p-8-6mm",
+  "destination": "/categories/spout"
+ },
+ {
+  "source": "/en/categories/spout/plastic-spout-hl086p-8-6mm",
+  "destination": "/en/categories/spout"
+ },
+ {
+  "source": "/categories/spout/plastic-spout-hl082d-8-2mm",
+  "destination": "/categories/spout"
+ },
+ {
+  "source": "/en/categories/spout/plastic-spout-hl082d-8-2mm",
+  "destination": "/en/categories/spout"
+ },
+ {
+  "source": "/categories/mascara-packaging/plastic-spout-hl070dlj-7mm",
+  "destination": "/categories"
+ },
+ {
+  "source": "/en/categories/mascara-packaging/plastic-spout-hl070dlj-7mm",
+  "destination": "/en/categories"
+ },
+ {
+  "source": "/categories/lipstick-packaging/plastic-spout-hl070dl-7mm",
+  "destination": "/categories"
+ },
+ {
+  "source": "/en/categories/lipstick-packaging/plastic-spout-hl070dl-7mm",
+  "destination": "/en/categories"
+ },
+ {
+  "source": "/categories/mascara-packaging/plastic-spout-hl070j-7mm",
+  "destination": "/categories"
+ },
+ {
+  "source": "/en/categories/mascara-packaging/plastic-spout-hl070j-7mm",
+  "destination": "/en/categories"
+ },
+ {
+  "source": "/categories/lipstick-packaging/plastic-spout-hl070-7mm",
+  "destination": "/categories"
+ },
+ {
+  "source": "/en/categories/lipstick-packaging/plastic-spout-hl070-7mm",
+  "destination": "/en/categories"
+ },
+ {
+  "source": "/categories/spout/plastic-spout-hl070dt-7mm",
+  "destination": "/categories/spout/hl070dt"
+ },
+ {
+  "source": "/en/categories/spout/plastic-spout-hl070dt-7mm",
+  "destination": "/en/categories/spout/hl070dt"
+ },
+ {
+  "source": "/categories/spout/plastic-spout-hl013-1-3mm",
+  "destination": "/categories/spout"
+ },
+ {
+  "source": "/en/categories/spout/plastic-spout-hl013-1-3mm",
+  "destination": "/en/categories/spout"
+ },
+ {
+  "source": "/categories/spout/plastic-spout-hl048d-cx048-4-8mm",
+  "destination": "/categories/spout"
+ },
+ {
+  "source": "/en/categories/spout/plastic-spout-hl048d-cx048-4-8mm",
+  "destination": "/en/categories/spout"
+ },
+ {
+  "source": "/categories/spout/plastic-spout-hl060d-sr060-6mm",
+  "destination": "/categories/spout/hl060d"
+ },
+ {
+  "source": "/en/categories/spout/plastic-spout-hl060d-sr060-6mm",
+  "destination": "/en/categories/spout/hl060d"
+ },
+ {
+  "source": "/categories/spout/plastic-spout-hl080d-8mm",
+  "destination": "/categories/spout/hl080d"
+ },
+ {
+  "source": "/en/categories/spout/plastic-spout-hl080d-8mm",
+  "destination": "/en/categories/spout/hl080d"
+ },
+ {
+  "source": "/categories/spout/plastic-spout-hl050d-5mm",
+  "destination": "/categories/spout/hl050d"
+ },
+ {
+  "source": "/en/categories/spout/plastic-spout-hl050d-5mm",
+  "destination": "/en/categories/spout/hl050d"
+ },
+ {
+  "source": "/categories/spout/plastic-spout-hl055d-1-5mm",
+  "destination": "/categories/spout"
+ },
+ {
+  "source": "/en/categories/spout/plastic-spout-hl055d-1-5mm",
+  "destination": "/en/categories/spout"
+ },
+ {
+  "source": "/categories/spout/plastic-spout-h055w-5mm-ldpe",
+  "destination": "/categories/spout"
+ },
+ {
+  "source": "/en/categories/spout/plastic-spout-h055w-5mm-ldpe",
+  "destination": "/en/categories/spout"
+ },
+ {
+  "source": "/categories/spout/plastic-spout-hl050-5mm",
+  "destination": "/categories/spout"
+ },
+ {
+  "source": "/en/categories/spout/plastic-spout-hl050-5mm",
+  "destination": "/en/categories/spout"
+ },
+ {
+  "source": "/categories/spout/plastic-spout-hl020-2mm",
+  "destination": "/categories/spout"
+ },
+ {
+  "source": "/en/categories/spout/plastic-spout-hl020-2mm",
+  "destination": "/en/categories/spout"
+ },
+ {
+  "source": "/categories/spout/plastic-spout-hl018-1-8mm",
+  "destination": "/categories/spout"
+ },
+ {
+  "source": "/en/categories/spout/plastic-spout-hl018-1-8mm",
+  "destination": "/en/categories/spout"
+ }
+]
