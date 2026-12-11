@@ -283,7 +283,7 @@ export default async function ProductDetailPage({ params }: Props) {
 
                   <div className="mt-3 px-2 pb-3 pt-1">
                     <h3 className="break-words font-medium text-[var(--color-ink)] group-hover:text-[var(--color-accent)]">
-                      {item.name}
+                      {item.card ? <>{item.card.model}{item.card.facts ? <span className="related-card-facts">{item.card.facts}</span> : null}</> : item.name}
                     </h3>
                     <div className="mt-1.5 h-px w-0 bg-[var(--color-accent)] transition-all duration-300 group-hover:w-8" />
                   </div>

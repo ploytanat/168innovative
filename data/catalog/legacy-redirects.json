@@ -1,29 +1,5 @@
 [
  {
-  "source": "/categories/ball-chain/ball-chain-decorative",
-  "destination": "/categories"
- },
- {
-  "source": "/en/categories/ball-chain/ball-chain-decorative",
-  "destination": "/en/categories"
- },
- {
-  "source": "/categories/dispensing-press-cap/q20-04",
-  "destination": "/categories"
- },
- {
-  "source": "/en/categories/dispensing-press-cap/q20-04",
-  "destination": "/en/categories"
- },
- {
-  "source": "/categories/soap-bag/soap-bag-110",
-  "destination": "/categories"
- },
- {
-  "source": "/en/categories/soap-bag/soap-bag-110",
-  "destination": "/en/categories"
- },
- {
   "source": "/categories/plastic-handle/spout-md11",
   "destination": "/categories"
  },
@@ -358,46 +334,6 @@
  {
   "source": "/en/categories/spout/spout-sm24",
   "destination": "/en/categories/spout"
- },
- {
-  "source": "/categories/lipstick-packaging/lipgloss-tube-w155-h99-9ml",
-  "destination": "/categories"
- },
- {
-  "source": "/en/categories/lipstick-packaging/lipgloss-tube-w155-h99-9ml",
-  "destination": "/en/categories"
- },
- {
-  "source": "/categories/plastic-handle/plastic-rail-77-length",
-  "destination": "/categories"
- },
- {
-  "source": "/en/categories/plastic-handle/plastic-rail-77-length",
-  "destination": "/en/categories"
- },
- {
-  "source": "/categories/plastic-handle/plastic-rail-b",
-  "destination": "/categories"
- },
- {
-  "source": "/en/categories/plastic-handle/plastic-rail-b",
-  "destination": "/en/categories"
- },
- {
-  "source": "/categories/plastic-handle/plastic-handle-s",
-  "destination": "/categories"
- },
- {
-  "source": "/en/categories/plastic-handle/plastic-handle-s",
-  "destination": "/en/categories"
- },
- {
-  "source": "/categories/plastic-handle/plastic-handle-m",
-  "destination": "/categories"
- },
- {
-  "source": "/en/categories/plastic-handle/plastic-handle-m",
-  "destination": "/en/categories"
  },
  {
   "source": "/categories/spout/coffee-bag-valve-hl-ta-5-1-18-9-mm",

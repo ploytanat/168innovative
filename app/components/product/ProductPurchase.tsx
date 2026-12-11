@@ -49,7 +49,7 @@ export default function ProductPurchase({ product, locale }: { product: ProductV
         alt={`${product.image.alt}${detail ? ` — ${detail}` : ''}`} colors={data ? undefined : product.colors} nav={nav} />
       <ProductDescription product={product} locale={locale} />
     </div>
-    <div>
+    <div className="product-purchase-side">
       <ProductSummary product={product} locale={locale} hideEnquiry={!!data} />
       {data && <div className="catalog-options">
         {data.attributes.map(a => {

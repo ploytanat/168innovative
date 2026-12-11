@@ -12,7 +12,7 @@ A model counts as a target only if it is published on the site (--published: a s
 GET /wp-json/168-catalog/v1/groups). Unpublished models send their old URLs to the category page
 instead of a 404; re-run after publishing more models to point those URLs at the product.
 
-Usage: python scripts/build_legacy_redirects.py <legacy.json> <categories.json> --published <groups.json> [--retire all|spout,...]
+Usage: python scripts/build_legacy_redirects.py <legacy.json> <categories.json> --published <groups.json> [--retire all|spout,...] [--keep slug,...]
 """
 import csv, json, re, sys
 from pathlib import Path
@@ -21,7 +21,7 @@ import openpyxl
 ROOT = Path(__file__).resolve().parent.parent
 
 
-def main(legacy_path, categories_path, retire, published_path):
+def main(legacy_path, categories_path, retire, published_path, keep=frozenset()):
     legacy = json.loads(Path(legacy_path).read_text(encoding='utf-8'))
     cats = {c['id']: c['slug'] for c in json.loads(Path(categories_path).read_text(encoding='utf-8'))}
     wb = openpyxl.load_workbook(ROOT / 'data/catalog/catalog-review.xlsx', read_only=True, data_only=True)
@@ -37,6 +37,8 @@ def main(legacy_path, categories_path, retire, published_path):
         cat = cats.get((p.get('product_category') or [0])[0])
         if not cat:
             review.append({'old': p['slug'], 'new': '', 'match': 'no category — unreachable, skipped'}); continue
+        if p['slug'] in keep:
+            review.append({'old': f'/categories/{cat}/{p["slug"]}', 'new': '', 'match': 'kept live (--keep)'}); continue
         if cat not in retire:
             review.append({'old': f'/categories/{cat}/{p["slug"]}', 'new': '', 'match': 'kept live (category not retired yet)'}); continue
         tokens = '-' + p['slug'].lower() + '-'
@@ -64,8 +66,9 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser()
     parser.add_argument('legacy'); parser.add_argument('categories')
     parser.add_argument('--published', required=True, help='saved JSON of /wp-json/168-catalog/v1/groups')
+    parser.add_argument('--keep', default='', help='comma-separated legacy slugs to keep live (no redirect, not hidden)')
     parser.add_argument('--retire', default='all', help="comma-separated category slugs to retire, or 'all'")
     args = parser.parse_args()
     cats = json.loads(Path(args.categories).read_text(encoding='utf-8'))
     retire = {c['slug'] for c in cats} if args.retire == 'all' else set(args.retire.split(','))
-    main(args.legacy, args.categories, retire, args.published)
+    main(args.legacy, args.categories, retire, args.published, frozenset(filter(None, args.keep.split(','))))
