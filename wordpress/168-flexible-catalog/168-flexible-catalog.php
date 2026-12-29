@@ -2,7 +2,7 @@
 /**
  * Plugin Name: 168 Flexible Catalog
  * Description: Flexible attributes, real variants and draft XML import for existing product/product_group CPTs. No ACF Pro dependency.
- * Version: 0.3.1
+ * Version: 0.3.3
  */
 if (!defined('ABSPATH')) exit;
 require_once __DIR__ . '/validation.php';
@@ -66,14 +66,16 @@ add_action('admin_enqueue_scripts', function () {
     $screen = get_current_screen();
     if (!$screen || $screen->post_type !== 'product_group' || $screen->base !== 'post') return;
     wp_enqueue_media();
-    wp_enqueue_script('ic168-admin', plugins_url('admin.js', __FILE__), array(), '0.3.1', true);
+    wp_enqueue_script('ic168-admin', plugins_url('admin.js', __FILE__), array(), '0.3.3', true);
     wp_localize_script('ic168-admin', 'ic168Rest', array('root'=>esc_url_raw(rest_url()), 'nonce'=>wp_create_nonce('wp_rest')));
-    wp_enqueue_style('ic168-admin', plugins_url('admin.css', __FILE__), array(), '0.3.1');
+    wp_enqueue_style('ic168-admin', plugins_url('admin.css', __FILE__), array(), '0.3.3');
 });
 add_action('save_post_product_group', function ($id) {
     if (wp_is_post_revision($id) || (defined('DOING_AUTOSAVE') && DOING_AUTOSAVE) || !current_user_can('edit_post',$id)) return;
     if (empty($_POST['ic168_nonce']) || !wp_verify_nonce(sanitize_text_field(wp_unslash($_POST['ic168_nonce'])), 'ic168_save') || !isset($_POST['ic168_payload'])) return;
     $data = json_decode(wp_unslash($_POST['ic168_payload']), true);
+    // Publishing is the only visibility switch: a published group is shown on the site.
+    if (is_array($data)) $data['visible'] = get_post_status($id) === 'publish';
     $error = ic168_validate($data);
     if (!$error && !empty($data['visible']) && (!has_post_thumbnail($id) || !has_term('', 'product_category', $id))) $error = 'ต้องกำหนดรูปหลักและหมวดหมู่ก่อนเปิดแสดงผล';
     $old = ic168_read($id, '_168_catalog');
@@ -116,14 +118,16 @@ add_action('save_post_product_group', function ($id) {
 add_action('rest_api_init', function () {
     register_rest_route('168-catalog/v1','/groups',array('methods'=>'GET','permission_callback'=>'__return_true','callback'=>function ($request) {
         $page = max(1,(int)$request->get_param('page')); $limit = min(100,max(1,(int)($request->get_param('per_page') ?: 50)));
-        $q = new WP_Query(array('post_type'=>'product_group','post_status'=>'publish','has_password'=>false,'posts_per_page'=>$limit,'paged'=>$page,'orderby'=>'ID','order'=>'ASC','meta_query'=>array(array('key'=>'_168_catalog_visible','value'=>'1'))));
+        $q = new WP_Query(array('post_type'=>'product_group','post_status'=>'publish','has_password'=>false,'posts_per_page'=>$limit,'paged'=>$page,'orderby'=>'ID','order'=>'ASC'));
         $rows = array();
         foreach ($q->posts as $post) {
             $d = ic168_data($post->ID,true);
-            if (!$d || empty($d['visible']) || ic168_validate($d)) continue;
+            if (!$d) continue;
+            $d['visible'] = true;
+            if (ic168_validate($d)) continue;
             $terms = wp_get_post_terms($post->ID,'product_category',array('orderby'=>'term_id'));
             if (is_wp_error($terms) || !$terms) continue;
-            $rows[] = array('id'=>$post->ID,'slug'=>$post->post_name,'modified'=>get_post_modified_time('c',true,$post),'category_id'=>$terms[0]->term_id,'category_slug'=>$terms[0]->slug,'image'=>get_the_post_thumbnail_url($post->ID,'full') ?: '', 'catalog'=>$d);
+            $rows[] = array('id'=>$post->ID,'slug'=>$post->post_name,'modified'=>get_post_modified_time('c',true,$post),'category_id'=>$terms[0]->term_id,'category_slug'=>$terms[0]->slug,'category_slugs'=>wp_list_pluck($terms,'slug'),'image'=>get_the_post_thumbnail_url($post->ID,'full') ?: '', 'catalog'=>$d);
         }
         $response = new WP_REST_Response($rows);
         $response->header('X-WP-TotalPages',(string)$q->max_num_pages);

@@ -25,9 +25,9 @@ add_action('save_post_product_group', function ($id, $post) {
     if ($post->post_status !== 'publish' && get_post_meta($id, '_168_catalog_visible', true) !== '1') return;
     ic168_revalidate_site();
 }, 30, 2);
-// Unpublishing or trashing a visible group must also clear it from the site.
+// Publishing (including quick/bulk edit), unpublishing or trashing must also update the site.
 add_action('transition_post_status', function ($new, $old, $post) {
-    if ($post->post_type === 'product_group' && $old === 'publish' && $new !== 'publish') ic168_revalidate_site();
+    if ($post->post_type === 'product_group' && ($old === 'publish') !== ($new === 'publish')) ic168_revalidate_site();
 }, 10, 3);
 
 add_action('admin_menu', function () {

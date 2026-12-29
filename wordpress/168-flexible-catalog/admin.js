@@ -63,7 +63,6 @@
     bilingual(info, 'ชื่อสินค้า', data.name);
     bilingual(info, 'รายละเอียด', data.description, true);
     input(info, 'SKU (ถ้ามี)', data, 'sku');
-    checkbox(info, 'เปิดแสดงผล (ต้อง Publish และตรวจข้อมูลก่อน)', data, 'visible');
     const label = element('label', info, 'ชนิดสินค้า'); const select = element('select', label);
     [['simple', 'Simple — ไม่มีตัวเลือก'], ['variable', 'Variable — มีตัวเลือก']].forEach(([value, name]) => { const option = element('option', select, name); option.value = value; });
     select.value = data.kind;

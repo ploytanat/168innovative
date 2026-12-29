@@ -204,8 +204,8 @@ export default function ProductGrid({
           {filtered.map((product, index) => {
             const href =
               locale === "en"
-                ? `/en/categories/${categorySlug}/${product.slug}`
-                : `/categories/${categorySlug}/${product.slug}`
+                ? `/en/categories/${product.categorySlug || categorySlug}/${product.slug}`
+                : `/categories/${product.categorySlug || categorySlug}/${product.slug}`
             return (
               <li key={product.id}>
                 <Link href={href} className="group block">

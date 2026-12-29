@@ -82,6 +82,8 @@ export type ProductView = {
   }
   categoryId: string
   categorySlug: string
+  /** Every category the product is listed in; categorySlug is the one its URL uses. */
+  categorySlugs?: string[]
   specs: ProductSpecView[]
   contentHtml?: string
   applicationHtml?: string

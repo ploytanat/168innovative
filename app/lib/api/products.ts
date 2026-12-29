@@ -400,7 +400,7 @@ export async function getAllProductsByCategory(slug: string, locale: Locale) {
 
   const groups = (await getCatalogGroups())
     .map((g) => mapGroupToProductView(g, locale, catMap))
-    .filter((p) => p.categorySlug === slug)
+    .filter((p) => p.categorySlug === slug || p.categorySlugs?.includes(slug))
 
   const firstBatch = await _getProductsByCategoryBatch(categoryId, 1, 100)
   let data = firstBatch.data
@@ -428,6 +428,7 @@ type CatalogGroupRow = {
   modified?: string
   category_id?: number
   category_slug: string
+  category_slugs?: string[]
   image: string
   catalog: CatalogData
 }
@@ -517,6 +518,7 @@ function mapGroupToProductView(
     image: { src: image, alt: name },
     categoryId: String(categoryId),
     categorySlug: row.category_slug,
+    categorySlugs: row.category_slugs,
     specs: [
       { label: locale === "th" ? "รุ่น" : "Model", value: data.model },
       ...data.specs.map((s) => ({ label: catalogText(s.label, locale), value: specValue(s.value) })),
